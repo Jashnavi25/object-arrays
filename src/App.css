@@ -1,0 +1,104 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+
+body {
+  margin: 0;                               /* Remove default browser margin */
+  font-family: Arial, sans-serif;          /* Use a clean, readable font */
+  background: #f4f6f9;                     /* Light gray background */
+  color: #222;                             /* Default text color */
+
+  /* NEW: Center the entire app container */
+  display: flex;                           /* Enable flexbox on body */
+  justify-content: center;                 /* Horizontal centering */
+  align-items: center;                     /* Vertical centering */
+  min-height: 100vh;                       /* Full viewport height */
+}
+
+/* ------------------------------
+   APP CONTAINER
+------------------------------ */
+
+.app {
+  width: 100%;                             /* Allow shrink/stretch */
+  max-width: 700px;                        /* Keep content narrow */
+  padding: 20px;                           /* Spacing inside the box */
+  background: white;                       /* White background for content */
+  border-radius: 10px;                     /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);  /* Light drop shadow for depth */
+}
+
+/* ------------------------------
+   HEADINGS & PARAGRAPHS
+------------------------------ */
+
+h1 {
+  text-align: center;                      /* Centered heading */
+  color: #333;                             /* Dark gray heading color */
+}
+
+p {
+  text-align: center;                      /* Center the description text */
+  font-size: 14px;                         /* Slightly smaller font */
+  color: #555;                             /* Muted gray color */
+}
+
+/* ------------------------------
+   TABLE STYLES
+------------------------------ */
+
+table {
+  width: 100%;                             /* Stretch across container */
+  border-collapse: collapse;               /* Merge cell borders */
+  margin-top: 20px;                        /* Space above the table */
+}
+
+th, td {
+  border: 1px solid #ddd;                  /* Light gray border */
+  padding: 10px;                           /* Inside spacing */
+  text-align: center;                      /* Center cell content */
+}
+
+th {
+  background: #0077cc;                     /* Blue background for header */
+  color: white;                            /* White text */
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;                     /* Alternate row shading */
+}
+
+/* ------------------------------
+   BUTTON STYLES
+------------------------------ */
+
+button {
+  background: #0077cc;                     /* Primary blue */
+  color: white;                            /* White text */
+  border: none;                            /* No border */
+  padding: 6px 10px;                       /* Button spacing */
+  border-radius: 5px;                      /* Rounded corners */
+  cursor: pointer;                         /* Pointer on hover */
+}
+
+button:hover {
+  background: #005fa3;                     /* Darker blue on hover */
+}
+
+/* ------------------------------
+   FORM STYLES
+------------------------------ */
+
+.form {
+  margin-top: 20px;                        /* Space above form */
+  display: flex;                           /* Arrange inputs side by side */
+  gap: 10px;                               /* Gap between fields */
+  justify-content: center;                 /* Center horizontally inside app */
+  flex-wrap: wrap;                         /* Allow wrap on smaller screens */
+}
+
+.form input {
+  padding: 8px;                            /* Inside spacing */
+  border: 1px solid #ccc;                  /* Light border */
+  border-radius: 5px;                      /* Rounded corners */
+}
